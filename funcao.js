@@ -8,7 +8,7 @@ saudacao();
 
 
 // esta tem parametro
-function somar (a, b){ // parametros
+function somar(a, b) { // parametros
 
     return a + b;
 }

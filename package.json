@@ -12,5 +12,13 @@
   "type": "commonjs",
   "dependencies": {
     "prompt-sync": "^4.2.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luanlhp777/aulaFuncoes2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Luanlhp777/aulaFuncoes2/issues"
+  },
+  "homepage": "https://github.com/Luanlhp777/aulaFuncoes2#readme"
 }
